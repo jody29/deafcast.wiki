@@ -1,7 +1,7 @@
 # Test 2
 
 ## Hoe ging de test?
-De test ging op zich goed. Ik had helaas niet heel veel kunnen maken door paar dingen die niet wilden werken in Javascript, maar ben uiteindelijk wel iets meer wijzer geworden.
+De test ging op zich goed. Ik had helaas niet heel veel kunnen maken door paar dingen die niet wilden werken in Javascript, maar ben uiteindelijk wel iets meer wijzer geworden. Dit kwam vooral door de dingen die anderen hadden gemaakt, hier heb ik gekeken naar de feedback die hun kregen en wat do's en don'ts zijn voor het ontwerp. 
 
 ## Plan vooraf.
 Ik wilde eigenlijk vooral weten of het een idee was om de snelheid het lezen aan te kunnen passen. Gezien Marie aangaf een ongeduldig type te zijn, wilt ze niet dat ze moet wachten op de tekst die te voorschijn komt.
