@@ -12,6 +12,7 @@ Deze test ging al stukken beter voor mij. Ik had nu ook veel meer om te laten zi
 * De nuance mag wat meer overdreven. Bold en italic zijn nog te onduidelijk. Maak het overdreven met verschillende lettertypen.
 * Geel is de favoriete kleur van Marie.
 * Marie wilt niet moeten klikken om naar de volgende tekst te gaan. Ze wilt lekker achterover kunnen zitten en lezen.
+* Marie is dol op wijn.
 
 ## Inspiratie
 * pulp fiction in tekst
