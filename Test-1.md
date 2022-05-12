@@ -15,5 +15,5 @@ Test ging wat mij betreft goed. Had voor de test nog geen prototype, maar had we
 * Variëren met lettertypes om emotie te tonen helpt ook.
 * Mag heel overdreven worden qua emotie. Liever te veel zien dan te subtiel.
 
-## Wat neem ik mee naar volgende test?
+## Vervolgstappen na test?
 Ik ga in mijn prototype kijken of ik iets kan doen dat de tekst van de podcast in beeld komt op moment dat ze op start podcast klikt. Dan zal de tekst letter voor letter in beeld komen. Het is de bedoeling dat Marie zelf de snelheid van de tekst kan aanpassen naar haar voorkeur. Ook zal ik gaan kijken naar verschillende font-weights/font-styles per emotie. Zo probeer ik de emotie te tonen die Marie niet kan horen bij een podcast. Gezien Marie een Ux-designer is zal ik een podcast gaan zoeken die gaat over UX-design. 
